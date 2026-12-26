@@ -45,3 +45,8 @@ BEAUTY10 (−10%), VIP20 (−20%), WELCOME2000 (−2000 ₸).
 
 - `docs/BEAUTY_HUB_Presentation.pptx` – презентация к защите
 - `docs/BEAUTY_HUB_Отчёт.docx` – отчёт по проекту
+
+## Видео защиты
+
+- [Видео 1 (7:00)](video/defense_part1.mp4)
+- [Видео 2 (5:08)](video/defense_part2.mp4)
